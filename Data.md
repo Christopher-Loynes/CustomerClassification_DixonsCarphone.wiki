@@ -1,5 +1,3 @@
-## 'Data':
-
 The data structure used for the project is shown below. The files are not included in the repository, due to a confidential agreement.
 
 ## .csv files
